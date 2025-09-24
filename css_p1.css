@@ -1,0 +1,41 @@
+header{
+    background-color: red;
+}
+div.div5{
+    background-color: rgb(61, 5, 5);
+}
+ul{
+    color: white;
+}
+h1{
+    color: white;
+}
+h2{
+    color: white;
+}
+h3{
+    color: white;
+}
+a#k{
+    color:chartreuse ;
+    background-color: white;   
+}
+body{
+ 
+    /* background-color: aqua; */
+    background: linear-gradient(rgb(40, 3, 3),rgba(245, 15, 15, 0.6)),
+    url('../../../Downloads/images/alexandru-stavrica.jpg');
+    background-position: center;
+    background-attachment: scroll;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+p{
+    color: brown;
+}
+a{
+    color: white;
+}
+h3#n{
+    color: blue;
+}
